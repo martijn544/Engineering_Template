@@ -1,2 +1,2 @@
 # Engineering project template
-Fill PROJECT.md. Start Codex at repository root with a coordinator model. Configure specialist model IDs and agent profiles for your installed Codex version; these Markdown roles do not enforce routing or permissions. Do not silently substitute models. Create boards only as requested. Keep empty directories optional. No CAD tools or validation commands have been tested with this template.
+Template for electronics engineering template. Also includes https://github.com/ModelRift/openscad-skill/ in the mechanical department for creating enclosures. Id include their repo instead of just ctrl+c/ctrl+v but I'm new to github.  
