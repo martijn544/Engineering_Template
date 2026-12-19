@@ -1,2 +1,2 @@
-# Engineering_Template
-Basic engineering template for embedded system using agents. Following disciplines are included: electronics, software, and mechanical (for enclosures, buttons and such))
+# Engineering project template
+Fill PROJECT.md. Start Codex at repository root with a coordinator model. Configure specialist model IDs and agent profiles for your installed Codex version; these Markdown roles do not enforce routing or permissions. Do not silently substitute models. Create boards only as requested. Keep empty directories optional. No CAD tools or validation commands have been tested with this template.
