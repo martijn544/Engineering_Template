@@ -8,10 +8,15 @@ Use when selecting components to be mounted on a printed circuit board. Do not u
 ## Supplier selection
 
 - Prefer JLCPCB assembly parts: Basic > Preferred Extended > Extended.
-- Require stock >100, sufficient production quantity, and an English datasheet.
-- If no suitable JLCPCB part exists, search Mouser, DigiKey or Conrad for in-stock alternatives with English datasheets.
-- Ask user approval before selecting externally sourced parts requiring manual soldering.
+- If no suitable JLCPCB part exists, search Mouser, Conrad, or Digikey, in that order.
 - Verify current stock, specifications, pinout and footprint. Never invent data.
+
+
+## Rules
+
+- Components must be in stock with at >100 available at supplier.
+- Component must have an English datasheet.
+- Ask user approval before selecting externally sourced parts requiring manual soldering.
 - If the component is a key component, update Electronics_Design.md
 
 ## Derating
