@@ -47,9 +47,3 @@ You are responsible for providing missing schematic symbols, footprints and STP 
   - Footprint
   - MPN
   - STP file
-
-# Skills
-- Use schematic-top-sheet skill for top sheet
-- Use schematic-design skill for subsequent sheets
-
-## 
