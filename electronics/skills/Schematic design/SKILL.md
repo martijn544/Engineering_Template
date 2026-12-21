@@ -50,6 +50,7 @@ Apply during Phase 2. Current ranges refer to current per pin.
 
 # Drawing style
 
+- Use the schematics in the Drawing examples folder as example for the drawing style
 - Use a consistent grid, alignment and spacing.
 - Prefer left-to-right signal flow, power above and ground below.
 - Use the triangular symbol for ground. Do not show the net name unless it is an isolated or otherwise secondary ground net.
